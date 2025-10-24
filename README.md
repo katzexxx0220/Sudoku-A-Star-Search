@@ -1,4 +1,4 @@
-**A* Search Algorithm for Sudoku Solver in Java**
+**A* Search Algorithm for Sudoku Solver in Java*
 
 **Overview**
 This project implements an A* search algorithm to solve Sudoku puzzles efficiently.
